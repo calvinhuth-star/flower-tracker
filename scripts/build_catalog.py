@@ -30,8 +30,10 @@ CSS_OUT = PUBLIC_DIR / "styles.css"
 # These are preserved across rebuilds and merged with extracted XLSX images.
 # Add entries here when you source photos outside the workbook.
 EXTRA_IMAGES: dict[int, str] = {
-    22: "row-22-after-eight.jpg",   # Twyning's After Eight — Wikimedia Commons (CC-BY-SA)
-    25: "row-25-pooh.jpg",          # Dahlia Pooh — Wikimedia Commons (CC-BY-SA)
+    22: "row-22-after-eight.jpg",   # Twyning's After Eight — web reference
+    23: "row-23-mystic-spirit.jpg", # Mystic Spirit — web reference
+    24: "row-24-waltzing-matilda.jpg", # Waltzing Matilda — web reference
+    25: "row-25-pooh.jpg",          # Dahlia Pooh — web reference
 }
 
 TRACKER_SHEET = "Flower Tracker"

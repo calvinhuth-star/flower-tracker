@@ -2,7 +2,7 @@
   "generated": "2026-04-28",
   "source": "data/source/Halle_Dahlia_Flower_Tracker_2026_with_images.xlsx",
   "record_count": 24,
-  "image_count": 22,
+  "image_count": 24,
   "records": [
     {
       "row": 2,
@@ -1077,7 +1077,7 @@
     },
     {
       "row": 23,
-      "image": null,
+      "image": "assets/flowers/row-23-mystic-spirit.jpg",
       "fields": {
         "Image": "wishlist / no PDF image",
         "Tuber Code / Bulb Label": null,
@@ -1128,7 +1128,7 @@
     },
     {
       "row": 24,
-      "image": null,
+      "image": "assets/flowers/row-24-waltzing-matilda.jpg",
       "fields": {
         "Image": "wishlist / no PDF image",
         "Tuber Code / Bulb Label": null,
