@@ -206,9 +206,14 @@ def badge_class(value: Any) -> str:
     return slugify(text(value, "unknown"))
 
 
+SUMMARY_SKIP_METRICS = {"image source"}
+
+
 def render_summary(summary: list[dict[str, str]]) -> str:
     cards = []
     for item in summary:
+        if item['metric'].strip().lower() in SUMMARY_SKIP_METRICS:
+            continue
         cards.append(
             f"""<article class=\"summary-card\">
           <p>{esc(item['metric'])}</p>
@@ -631,6 +636,7 @@ section {
 .status-wishlist { background: #f3d7a3; }
 .bee-yes { background: var(--blush); }
 .bee-no { background: #e8e0d2; }
+.bee-maybe { background: #fef3c0; color: #78350f; }
 
 .flower-details {
   display: grid;

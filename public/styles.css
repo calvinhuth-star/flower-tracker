@@ -269,6 +269,7 @@ section {
 .status-wishlist { background: #f3d7a3; }
 .bee-yes { background: var(--blush); }
 .bee-no { background: #e8e0d2; }
+.bee-maybe { background: #fef3c0; color: #78350f; }
 
 .flower-details {
   display: grid;
