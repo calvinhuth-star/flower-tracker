@@ -1,0 +1,430 @@
+:root {
+  --cream: #f8f1e6;
+  --paper: #fffaf1;
+  --leaf: #1f4a36;
+  --leaf-dark: #143326;
+  --sage: #9aa98a;
+  --sage-soft: #dfe5d4;
+  --dahlia: #c8647c;
+  --blush: #f0c7c6;
+  --clay: #b86548;
+  --gold: #c69a3b;
+  --ink: #24302a;
+  --muted: #69756d;
+  --line: rgba(31, 74, 54, 0.18);
+  --shadow: 0 24px 70px rgba(20, 51, 38, 0.14);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at top left, rgba(240, 199, 198, 0.48), transparent 28rem),
+    linear-gradient(135deg, var(--cream), #f3e4d0 52%, #e7dcc5);
+  font-family: ui-serif, Georgia, Cambria, "Times New Roman", serif;
+  line-height: 1.5;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(31, 74, 54, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(31, 74, 54, 0.035) 1px, transparent 1px);
+  background-size: 34px 34px;
+  mix-blend-mode: multiply;
+}
+
+.screen-controls {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: center;
+  gap: 0.65rem;
+  padding: 0.75rem;
+  background: rgba(248, 241, 230, 0.86);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.screen-controls a,
+.screen-controls button {
+  border: 1px solid rgba(31, 74, 54, 0.22);
+  border-radius: 999px;
+  color: var(--leaf-dark);
+  background: rgba(255, 250, 241, 0.86);
+  padding: 0.55rem 0.9rem;
+  font: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.screen-controls button {
+  color: white;
+  background: var(--leaf);
+  border-color: var(--leaf);
+}
+
+.cover,
+main {
+  width: min(1180px, calc(100% - 2rem));
+  margin-inline: auto;
+}
+
+.cover {
+  min-height: 72vh;
+  display: grid;
+  align-content: center;
+  padding: 7rem 0 4rem;
+  position: relative;
+}
+
+.cover::after {
+  content: "✽";
+  position: absolute;
+  right: 3vw;
+  top: 18vh;
+  color: rgba(200, 100, 124, 0.18);
+  font-size: clamp(9rem, 21vw, 18rem);
+  line-height: 1;
+}
+
+.eyebrow {
+  margin: 0 0 0.8rem;
+  color: var(--clay);
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 0.78rem;
+  font-weight: 750;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+h3,
+p { margin-top: 0; }
+h1 {
+  max-width: 9ch;
+  margin-bottom: 1rem;
+  color: var(--leaf-dark);
+  font-size: clamp(4.6rem, 15vw, 12rem);
+  line-height: 0.82;
+  letter-spacing: -0.08em;
+}
+
+.lede {
+  max-width: 44rem;
+  color: var(--leaf);
+  font-size: clamp(1.15rem, 2.4vw, 1.75rem);
+}
+
+.cover-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.75rem;
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.cover-meta span {
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(255, 250, 241, 0.72);
+  padding: 0.58rem 0.85rem;
+}
+
+section {
+  margin: 0 0 5rem;
+  page-break-inside: avoid;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 1rem;
+  margin-bottom: 1.4rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.section-heading h2 {
+  margin-bottom: 0.55rem;
+  color: var(--leaf-dark);
+  font-size: clamp(2rem, 5vw, 4.2rem);
+  line-height: 0.95;
+  letter-spacing: -0.045em;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 1rem;
+}
+
+.summary-card,
+.care-item,
+.flower-card {
+  border: 1px solid var(--line);
+  background: rgba(255, 250, 241, 0.78);
+  box-shadow: var(--shadow);
+}
+
+.summary-card {
+  border-radius: 28px;
+  padding: 1.15rem;
+}
+
+.summary-card p {
+  margin-bottom: 0.4rem;
+  color: var(--muted);
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 0.84rem;
+}
+
+.summary-card strong {
+  color: var(--leaf-dark);
+  font-size: 2.45rem;
+  line-height: 1;
+}
+
+.flower-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.35rem;
+}
+
+.flower-card {
+  display: grid;
+  grid-template-rows: 280px 1fr;
+  overflow: hidden;
+  border-radius: 34px;
+  break-inside: avoid;
+}
+
+.flower-photo {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, var(--sage-soft), var(--blush));
+}
+
+.flower-photo img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.image-placeholder {
+  height: 100%;
+  display: grid;
+  place-items: center;
+  color: rgba(31, 74, 54, 0.58);
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.flower-body { padding: 1.15rem; }
+.flower-kicker {
+  color: var(--clay);
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.flower-card h3 {
+  margin: 0.2rem 0 0.75rem;
+  color: var(--leaf-dark);
+  font-size: 1.8rem;
+  line-height: 1;
+}
+
+.badge-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.42rem;
+  margin-bottom: 0.95rem;
+}
+
+.badge {
+  border-radius: 999px;
+  background: var(--sage-soft);
+  color: var(--leaf-dark);
+  padding: 0.28rem 0.52rem;
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.status-owned { background: #dfead2; }
+.status-wishlist { background: #f3d7a3; }
+.bee-yes { background: var(--blush); }
+.bee-no { background: #e8e0d2; }
+
+.flower-details {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem 0.9rem;
+  margin: 0 0 1rem;
+}
+
+.flower-details div {
+  border-top: 1px solid var(--line);
+  padding-top: 0.45rem;
+}
+
+.flower-details dt {
+  color: var(--muted);
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.flower-details dd {
+  margin: 0.12rem 0 0;
+  color: var(--ink);
+}
+
+.notes {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.94rem;
+}
+
+.care-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+.care-item {
+  border-radius: 26px;
+  padding: 1.05rem;
+  break-inside: avoid;
+}
+
+.care-timing {
+  color: var(--dahlia);
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 0.78rem;
+  font-weight: 850;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.care-item h3 {
+  margin: 0.3rem 0 0.45rem;
+  color: var(--leaf-dark);
+}
+
+.care-item p { margin-bottom: 0; color: var(--muted); }
+
+.table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background: rgba(255, 250, 241, 0.82);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 0.84rem;
+}
+
+th,
+td {
+  padding: 0.7rem 0.8rem;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--line);
+}
+
+th {
+  color: white;
+  background: var(--leaf);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+tbody tr:nth-child(even) { background: rgba(223, 229, 212, 0.36); }
+
+@media (max-width: 720px) {
+  .screen-controls { overflow-x: auto; justify-content: start; }
+  .cover { min-height: 56vh; padding-top: 4rem; }
+  .flower-grid { grid-template-columns: 1fr; }
+  .flower-card { grid-template-rows: 240px 1fr; }
+  .section-heading { display: block; }
+}
+
+@page {
+  size: letter;
+  margin: 0.5in;
+}
+
+@media print {
+  :root { --shadow: none; }
+  html { scroll-behavior: auto; }
+  body {
+    background: white;
+    color: #1d241f;
+    font-size: 10.5pt;
+  }
+  body::before,
+  .screen-controls { display: none !important; }
+  .cover,
+  main {
+    width: 100%;
+    margin: 0;
+  }
+  .cover {
+    min-height: auto;
+    padding: 0 0 0.35in;
+    page-break-after: always;
+  }
+  .cover::after { display: none; }
+  h1 { font-size: 58pt; letter-spacing: -0.06em; }
+  .lede { font-size: 14pt; }
+  section { margin-bottom: 0.35in; page-break-inside: auto; }
+  .summary-grid { grid-template-columns: repeat(4, 1fr); gap: 0.1in; }
+  .summary-card,
+  .care-item,
+  .flower-card,
+  .table-wrap {
+    background: white;
+    border-color: #cfd8cb;
+    box-shadow: none;
+  }
+  .flower-grid { grid-template-columns: repeat(2, 1fr); gap: 0.15in; }
+  .flower-card {
+    grid-template-rows: 2.45in 1fr;
+    border-radius: 14pt;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+  .flower-card h3 { font-size: 17pt; }
+  .flower-body { padding: 0.12in; }
+  .flower-details { gap: 0.06in 0.1in; }
+  .notes { font-size: 8.8pt; }
+  .care-grid { grid-template-columns: repeat(2, 1fr); gap: 0.12in; }
+  .appendix-section { page-break-before: always; }
+  .table-wrap { overflow: visible; border-radius: 0; }
+  table { font-size: 7.5pt; }
+  thead { display: table-header-group; }
+  tr { page-break-inside: avoid; }
+  th, td { padding: 0.08in; }
+  a { color: inherit; text-decoration: none; }
+}
