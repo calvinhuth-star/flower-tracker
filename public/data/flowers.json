@@ -159,7 +159,7 @@
     },
     {
       "row": 5,
-      "image": "assets/flowers/row-05-eveline.png",
+      "image": "assets/flowers/row-05-eveline.jpg",
       "fields": {
         "Image": null,
         "Tuber Code / Bulb Label": "eveline",
@@ -261,7 +261,7 @@
     },
     {
       "row": 7,
-      "image": "assets/flowers/row-07-pink-pearl.png",
+      "image": "assets/flowers/row-07-pink-pearl.jpg",
       "fields": {
         "Image": null,
         "Tuber Code / Bulb Label": "PP",
@@ -312,7 +312,7 @@
     },
     {
       "row": 8,
-      "image": "assets/flowers/row-08-evanah.png",
+      "image": "assets/flowers/row-08-evanah.jpg",
       "fields": {
         "Image": null,
         "Tuber Code / Bulb Label": "204",
@@ -414,7 +414,7 @@
     },
     {
       "row": 10,
-      "image": "assets/flowers/row-10-kelvin-floodlight.png",
+      "image": "assets/flowers/row-10-kelvin-floodlight.jpg",
       "fields": {
         "Image": null,
         "Tuber Code / Bulb Label": "KFL",
@@ -567,7 +567,7 @@
     },
     {
       "row": 13,
-      "image": "assets/flowers/row-13-g-k-hanstead-glorie-van-heemstede.png",
+      "image": "assets/flowers/row-13-glorie-van-heemstede.jpg",
       "fields": {
         "Image": null,
         "Tuber Code / Bulb Label": "GKH",
@@ -669,7 +669,7 @@
     },
     {
       "row": 15,
-      "image": "assets/flowers/row-15-carl-chilson.png",
+      "image": "assets/flowers/row-15-carl-chilson.jpg",
       "fields": {
         "Image": null,
         "Tuber Code / Bulb Label": "CC",

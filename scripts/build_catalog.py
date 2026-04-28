@@ -30,21 +30,30 @@ CSS_OUT = PUBLIC_DIR / "styles.css"
 # These OVERRIDE XLSX-extracted thumbnails. Preserved across rebuilds.
 # Add entries here when you source photos outside the workbook.
 EXTRA_IMAGES: dict[int, str] = {
-    3:  "row-03-penhill-watermelon.jpg",     # Floret library high-res
-    6:  "row-06-sandia-pouffe.jpg",           # Floret library high-res
-    9:  "row-09-boom-boom-white.jpg",         # Floret library high-res
-    11: "row-11-sweet-nathalie.jpg",          # Floret library high-res
-    12: "row-12-rocco.jpg",                   # Floret library high-res
-    14: "row-14-black-satin.jpg",             # Floret library high-res
-    16: "row-16-cafe-au-lait.jpg",            # Floret library high-res
-    17: "row-17-cornel-bronze.jpg",           # Floret library high-res
-    18: "row-18-fancy-pants.jpg",             # Floret library high-res
-    20: "row-20-mexico.jpg",                  # Floret library high-res
-    21: "row-21-ferncliff-copper.jpg",        # Floret library high-res
-    22: "row-22-after-eight.jpg",             # web reference
-    23: "row-23-mystic-spirit.jpg",           # web reference
-    24: "row-24-waltzing-matilda.jpg",        # Floret library high-res
-    25: "row-25-pooh.jpg",                    # Floret library high-res
+    # Floret library high-res
+    3:  "row-03-penhill-watermelon.jpg",
+    6:  "row-06-sandia-pouffe.jpg",
+    9:  "row-09-boom-boom-white.jpg",
+    11: "row-11-sweet-nathalie.jpg",
+    12: "row-12-rocco.jpg",
+    14: "row-14-black-satin.jpg",
+    16: "row-16-cafe-au-lait.jpg",
+    17: "row-17-cornel-bronze.jpg",
+    18: "row-18-fancy-pants.jpg",
+    20: "row-20-mexico.jpg",
+    21: "row-21-ferncliff-copper.jpg",
+    24: "row-24-waltzing-matilda.jpg",
+    25: "row-25-pooh.jpg",
+    # Wikimedia Commons
+    5:  "row-05-eveline.jpg",
+    10: "row-10-kelvin-floodlight.jpg",
+    13: "row-13-glorie-van-heemstede.jpg",
+    # Web nursery references (color-verified)
+    7:  "row-07-pink-pearl.jpg",
+    8:  "row-08-evanah.jpg",
+    15: "row-15-carl-chilson.jpg",
+    22: "row-22-after-eight.jpg",
+    23: "row-23-mystic-spirit.jpg",
 }
 
 TRACKER_SHEET = "Flower Tracker"
