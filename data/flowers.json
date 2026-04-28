@@ -108,12 +108,12 @@
     },
     {
       "row": 4,
-      "image": "assets/flowers/row-04-elise-houton.png",
+      "image": "assets/flowers/row-04-elsie-huston.jpg",
       "fields": {
         "Image": null,
         "Tuber Code / Bulb Label": "H3",
-        "Variety": "Elise Houton",
-        "PDF / Tag Name": "Elise Houton",
+        "Variety": "Elsie Huston",
+        "PDF / Tag Name": "Elsie Huston",
         "Status": "Owned",
         "Year": "2025",
         "Bee Friendly": "No",
@@ -135,8 +135,8 @@
         "Notes": "Could be misspelled or obscure; verify from plant tag/photo when it blooms."
       },
       "label": "H3",
-      "variety": "Elise Houton",
-      "tag_name": "Elise Houton",
+      "variety": "Elsie Huston",
+      "tag_name": "Elsie Huston",
       "status": "Owned",
       "year": "2025",
       "bee_friendly": "No",
