@@ -301,6 +301,37 @@ def render_appendix(records: list[dict[str, Any]]) -> str:
         </table>"""
 
 
+def render_catalog_sections(records: list[dict[str, Any]]) -> str:
+    owned = [r for r in records if text(r.get("status")).lower() == "owned"]
+    wishlist = [r for r in records if text(r.get("status")).lower() == "wishlist"]
+    sections = []
+    if owned:
+        sections.append(
+            f"""<section id=\"owned\" class=\"catalog-section\" aria-labelledby=\"owned-title\">
+      <div class=\"section-heading\">
+        <p class=\"eyebrow\">Photo-forward view</p>
+        <h2 id=\"owned-title\">Collection ({len(owned)} varieties)</h2>
+      </div>
+      <div class=\"flower-grid\">
+        {render_flower_cards(owned)}
+      </div>
+    </section>"""
+        )
+    if wishlist:
+        sections.append(
+            f"""<section id=\"wishlist\" class=\"catalog-section wishlist-section\" aria-labelledby=\"wishlist-title\">
+      <div class=\"section-heading\">
+        <p class=\"eyebrow\">On the radar</p>
+        <h2 id=\"wishlist-title\">Wishlist ({len(wishlist)} varieties)</h2>
+      </div>
+      <div class=\"flower-grid\">
+        {render_flower_cards(wishlist)}
+      </div>
+    </section>"""
+        )
+    return "\n\n    ".join(sections)
+
+
 def render_html(records: list[dict[str, Any]], summary: list[dict[str, str]], care_rows: list[dict[str, str]], image_count: int) -> str:
     generated = date.today().strftime("%B %-d, %Y")
     owned = sum(1 for r in records if text(r.get("status")).lower() == "owned")
@@ -315,7 +346,8 @@ def render_html(records: list[dict[str, Any]], summary: list[dict[str, str]], ca
 </head>
 <body>
   <nav class=\"screen-controls\" aria-label=\"Catalog controls\">
-    <a href=\"#catalog\">Catalog</a>
+    <a href=\"#owned\">Collection</a>
+    <a href=\"#wishlist\">Wishlist</a>
     <a href=\"#care\">Care Calendar</a>
     <a href=\"#appendix\">Table Appendix</a>
     <button type=\"button\" onclick=\"window.print()\">Print / Save PDF</button>
@@ -344,15 +376,7 @@ def render_html(records: list[dict[str, Any]], summary: list[dict[str, str]], ca
       </div>
     </section>
 
-    <section id=\"catalog\" class=\"catalog-section\" aria-labelledby=\"catalog-title\">
-      <div class=\"section-heading\">
-        <p class=\"eyebrow\">Photo-forward view</p>
-        <h2 id=\"catalog-title\">Dahlia Catalog</h2>
-      </div>
-      <div class=\"flower-grid\">
-        {render_flower_cards(records)}
-      </div>
-    </section>
+    {render_catalog_sections(records)}
 
     <section id=\"care\" class=\"care-section\" aria-labelledby=\"care-title\">
       <div class=\"section-heading\">
@@ -650,6 +674,8 @@ section {
 
 .status-owned { background: #dfead2; }
 .status-wishlist { background: #f3d7a3; }
+.wishlist-section { border-top: 2px dashed var(--sage); padding-top: 1.5rem; }
+.wishlist-section .section-heading h2::after { content: ' ✦'; opacity: 0.4; font-size: 0.7em; }
 .bee-yes { background: var(--blush); }
 .bee-no { background: #e8e0d2; }
 .bee-maybe { background: #fef3c0; color: #78350f; }
