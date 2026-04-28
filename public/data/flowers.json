@@ -57,7 +57,7 @@
     },
     {
       "row": 3,
-      "image": "assets/flowers/row-03-penhill-watermelon.png",
+      "image": "assets/flowers/row-03-penhill-watermelon.jpg",
       "fields": {
         "Image": null,
         "Tuber Code / Bulb Label": "H20",
@@ -210,7 +210,7 @@
     },
     {
       "row": 6,
-      "image": "assets/flowers/row-06-sandia-pouffe.png",
+      "image": "assets/flowers/row-06-sandia-pouffe.jpg",
       "fields": {
         "Image": null,
         "Tuber Code / Bulb Label": "SP",
@@ -363,7 +363,7 @@
     },
     {
       "row": 9,
-      "image": "assets/flowers/row-09-boom-boom-white.png",
+      "image": "assets/flowers/row-09-boom-boom-white.jpg",
       "fields": {
         "Image": null,
         "Tuber Code / Bulb Label": "BBW",
@@ -465,7 +465,7 @@
     },
     {
       "row": 11,
-      "image": "assets/flowers/row-11-sweet-nathalie.png",
+      "image": "assets/flowers/row-11-sweet-nathalie.jpg",
       "fields": {
         "Image": null,
         "Tuber Code / Bulb Label": "SN",
@@ -516,7 +516,7 @@
     },
     {
       "row": 12,
-      "image": "assets/flowers/row-12-rocco.png",
+      "image": "assets/flowers/row-12-rocco.jpg",
       "fields": {
         "Image": null,
         "Tuber Code / Bulb Label": null,
@@ -618,7 +618,7 @@
     },
     {
       "row": 14,
-      "image": "assets/flowers/row-14-black-satin.png",
+      "image": "assets/flowers/row-14-black-satin.jpg",
       "fields": {
         "Image": null,
         "Tuber Code / Bulb Label": "BS",
@@ -720,7 +720,7 @@
     },
     {
       "row": 16,
-      "image": "assets/flowers/row-16-caf-au-lait.png",
+      "image": "assets/flowers/row-16-cafe-au-lait.jpg",
       "fields": {
         "Image": null,
         "Tuber Code / Bulb Label": "CL",
@@ -771,7 +771,7 @@
     },
     {
       "row": 17,
-      "image": "assets/flowers/row-17-cornel-bronze.png",
+      "image": "assets/flowers/row-17-cornel-bronze.jpg",
       "fields": {
         "Image": null,
         "Tuber Code / Bulb Label": "CB",
@@ -822,7 +822,7 @@
     },
     {
       "row": 18,
-      "image": "assets/flowers/row-18-fancy-pants.png",
+      "image": "assets/flowers/row-18-fancy-pants.jpg",
       "fields": {
         "Image": null,
         "Tuber Code / Bulb Label": "FP",
@@ -924,7 +924,7 @@
     },
     {
       "row": 20,
-      "image": "assets/flowers/row-20-mexico.png",
+      "image": "assets/flowers/row-20-mexico.jpg",
       "fields": {
         "Image": null,
         "Tuber Code / Bulb Label": "Mex",
@@ -975,7 +975,7 @@
     },
     {
       "row": 21,
-      "image": "assets/flowers/row-21-ferncliff-copper.png",
+      "image": "assets/flowers/row-21-ferncliff-copper.jpg",
       "fields": {
         "Image": null,
         "Tuber Code / Bulb Label": null,

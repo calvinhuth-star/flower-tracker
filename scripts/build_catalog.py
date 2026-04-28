@@ -27,13 +27,24 @@ HTML_OUT = PUBLIC_DIR / "index.html"
 CSS_OUT = PUBLIC_DIR / "styles.css"
 
 # Manually sourced images: row number -> filename in IMAGE_DIR
-# These are preserved across rebuilds and merged with extracted XLSX images.
+# These OVERRIDE XLSX-extracted thumbnails. Preserved across rebuilds.
 # Add entries here when you source photos outside the workbook.
 EXTRA_IMAGES: dict[int, str] = {
-    22: "row-22-after-eight.jpg",   # Twyning's After Eight — web reference
-    23: "row-23-mystic-spirit.jpg", # Mystic Spirit — web reference
-    24: "row-24-waltzing-matilda.jpg", # Waltzing Matilda — web reference
-    25: "row-25-pooh.jpg",          # Dahlia Pooh — web reference
+    3:  "row-03-penhill-watermelon.jpg",     # Floret library high-res
+    6:  "row-06-sandia-pouffe.jpg",           # Floret library high-res
+    9:  "row-09-boom-boom-white.jpg",         # Floret library high-res
+    11: "row-11-sweet-nathalie.jpg",          # Floret library high-res
+    12: "row-12-rocco.jpg",                   # Floret library high-res
+    14: "row-14-black-satin.jpg",             # Floret library high-res
+    16: "row-16-cafe-au-lait.jpg",            # Floret library high-res
+    17: "row-17-cornel-bronze.jpg",           # Floret library high-res
+    18: "row-18-fancy-pants.jpg",             # Floret library high-res
+    20: "row-20-mexico.jpg",                  # Floret library high-res
+    21: "row-21-ferncliff-copper.jpg",        # Floret library high-res
+    22: "row-22-after-eight.jpg",             # web reference
+    23: "row-23-mystic-spirit.jpg",           # web reference
+    24: "row-24-waltzing-matilda.jpg",        # Floret library high-res
+    25: "row-25-pooh.jpg",                    # Floret library high-res
 }
 
 TRACKER_SHEET = "Flower Tracker"
@@ -152,10 +163,10 @@ def extract_images(ws: Any, row_names: dict[int, str]) -> dict[int, str]:
         out_path.write_bytes(data)
         images_by_row.setdefault(row, f"assets/flowers/{filename}")
 
-    # Merge manually sourced images; only apply if the file actually exists.
+    # Merge manually sourced images — these OVERRIDE XLSX thumbnails if the file exists.
     for extra_row, extra_filename in EXTRA_IMAGES.items():
         if (IMAGE_DIR / extra_filename).exists():
-            images_by_row.setdefault(extra_row, f"assets/flowers/{extra_filename}")
+            images_by_row[extra_row] = f"assets/flowers/{extra_filename}"
 
     return images_by_row
 
