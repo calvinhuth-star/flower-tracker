@@ -267,6 +267,8 @@ section {
 
 .status-owned { background: #dfead2; }
 .status-wishlist { background: #f3d7a3; }
+.wishlist-section { border-top: 2px dashed var(--sage); padding-top: 1.5rem; }
+.wishlist-section .section-heading h2::after { content: ' ✦'; opacity: 0.4; font-size: 0.7em; }
 .bee-yes { background: var(--blush); }
 .bee-no { background: #e8e0d2; }
 .bee-maybe { background: #fef3c0; color: #78350f; }
