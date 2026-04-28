@@ -49,6 +49,7 @@ EXTRA_IMAGES: dict[int, str] = {
     10: "row-10-kelvin-floodlight.jpg",
     13: "row-13-glorie-van-heemstede.jpg",
     # Web nursery references (color-verified)
+    2:  "row-02-larks-ebbe.jpg",
     4:  "row-04-elsie-huston.jpg",
     7:  "row-07-pink-pearl.jpg",
     8:  "row-08-evanah.jpg",
