@@ -26,6 +26,14 @@ JSON_OUT = DATA_DIR / "flowers.json"
 HTML_OUT = PUBLIC_DIR / "index.html"
 CSS_OUT = PUBLIC_DIR / "styles.css"
 
+# Manually sourced images: row number -> filename in IMAGE_DIR
+# These are preserved across rebuilds and merged with extracted XLSX images.
+# Add entries here when you source photos outside the workbook.
+EXTRA_IMAGES: dict[int, str] = {
+    22: "row-22-after-eight.jpg",   # Twyning's After Eight — Wikimedia Commons (CC-BY-SA)
+    25: "row-25-pooh.jpg",          # Dahlia Pooh — Wikimedia Commons (CC-BY-SA)
+}
+
 TRACKER_SHEET = "Flower Tracker"
 SUMMARY_SHEET = "Summary"
 CARE_SHEET = "Care Calendar"
@@ -117,8 +125,9 @@ def worksheet_image_row(image: Any) -> int | None:
 
 def extract_images(ws: Any, row_names: dict[int, str]) -> dict[int, str]:
     IMAGE_DIR.mkdir(parents=True, exist_ok=True)
+    preserved = set(EXTRA_IMAGES.values())
     for old_image in IMAGE_DIR.iterdir():
-        if old_image.is_file():
+        if old_image.is_file() and old_image.name not in preserved:
             old_image.unlink()
 
     images_by_row: dict[int, str] = {}
@@ -140,6 +149,11 @@ def extract_images(ws: Any, row_names: dict[int, str]) -> dict[int, str]:
         out_path = IMAGE_DIR / filename
         out_path.write_bytes(data)
         images_by_row.setdefault(row, f"assets/flowers/{filename}")
+
+    # Merge manually sourced images; only apply if the file actually exists.
+    for extra_row, extra_filename in EXTRA_IMAGES.items():
+        if (IMAGE_DIR / extra_filename).exists():
+            images_by_row.setdefault(extra_row, f"assets/flowers/{extra_filename}")
 
     return images_by_row
 

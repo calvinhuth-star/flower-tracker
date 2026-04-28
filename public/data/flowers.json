@@ -2,7 +2,7 @@
   "generated": "2026-04-28",
   "source": "data/source/Halle_Dahlia_Flower_Tracker_2026_with_images.xlsx",
   "record_count": 24,
-  "image_count": 20,
+  "image_count": 22,
   "records": [
     {
       "row": 2,
@@ -1026,7 +1026,7 @@
     },
     {
       "row": 22,
-      "image": null,
+      "image": "assets/flowers/row-22-after-eight.jpg",
       "fields": {
         "Image": "wishlist / no PDF image",
         "Tuber Code / Bulb Label": null,
@@ -1179,7 +1179,7 @@
     },
     {
       "row": 25,
-      "image": null,
+      "image": "assets/flowers/row-25-pooh.jpg",
       "fields": {
         "Image": "wishlist / no PDF image",
         "Tuber Code / Bulb Label": null,
